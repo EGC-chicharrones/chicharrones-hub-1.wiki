@@ -1,4 +1,4 @@
 Los grupos chicharrones-hub-1 y chicharrones-hub-2 han decidido seguir la siguiente política para la creación y nombrado de ramas:
 * La rama principal del proyecto será la rama **main**, a la que se integrarán los cambios del resto de ramas.
 * Por cada Work Item, se creará al menos una rama con la siguiente nomenclatura: **feature/nombre-del-work-item/nombre-de-la-funcionalidad**. Tanto el nombre del WI como de la funcionalidad deberán ser breves y estar escritos en minúsculas y separados por guiones. El nombre de la funcionalidad deberá estar en **inglés**.
-* Para integrar los cambios a la rama **main**, se hará creando pull requests, que deberán ser revisadas y aprobadas por al menos una persona de cada equipo. La PR seguirá la siguiente nomenclatura: **Nombre de la funcionalidad (Nombre del WI)**.
+* Para integrar los cambios a la rama **main**, se hará creando pull requests, que deberán ser revisadas y aprobadas por al menos una persona de cada equipo.

@@ -2,7 +2,7 @@ Los grupos chicharrones-hub-1 y chicharrones-hub-2 se comprometen a escribir los
 * **\<tipo>:** Describe la categoría o tipo de cambio. Es obligatorio y define qué tipo de cambio estás haciendo.
 * **\<mensaje breve>:** Describe en una frase corta el cambio realizado. Debe ser conciso y en infinitivo.
 * **Línea en blanco**
-* **\<descripción detallada>:** (opcional) Describe de forma más detallada el cambio realizado, sin extenderse demasiado.
+* **\<descripción detallada>:** Describe de forma más detallada el cambio realizado, sin extenderse demasiado. Debe referenciar el número de la issue al final de la descripción de la siguiente manera: **#nºissue**
 
 Los tipos de cambios pueden ser:
 * **feat:** Para la implementación de una nueva funcionalidad. Ejemplo: **feat: add Google authentication**

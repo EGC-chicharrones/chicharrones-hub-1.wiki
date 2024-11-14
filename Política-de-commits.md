@@ -13,3 +13,7 @@ Los tipos de cambios pueden ser:
 * **test:** Para añadir o modificar pruebas (tests) en el código. Ejemplo: **test: add test for user endpoint**
 
 Estos mensajes de commits deberán ser escritos en **inglés**.
+
+**Ejemplo de commit:**
+
+![image](https://github.com/user-attachments/assets/ffabab7f-f456-4b77-8eb1-f6b2cac7348f)

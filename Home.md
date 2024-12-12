@@ -1,1 +1,1 @@
-Welcome to the chicharrones-hub-1 wiki!
+Welcome to the chicharrones-hub wiki!

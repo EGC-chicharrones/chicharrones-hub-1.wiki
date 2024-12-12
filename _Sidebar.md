@@ -1,11 +1,13 @@
-# Carpeta1
+# Chicharrones-hub-1
 
-* [Modelo de portada](Carpeta1/Modelo-de-portada)
-* [Diario del equipo](Carpeta1/Diario-del-Equipo)
-* [Documento del proyecto](Carpeta1/Documento-del-proyecto)
+* [Modelo de portada](Chicharrones-hub-1/Modelo-de-portada)
+* [Diario del equipo](Chicharrones-hub-1/Diario-del-Equipo)
+* [Documento del proyecto](Chicharrones-hub-1/Documento-del-proyecto)
 
-# Carpeta1
+# Chicharrones-hub-2
 
-* [Modelo de portada](Carpeta1/Modelo-de-portada)
-* [Diario del equipo](Carpeta1/Diario-del-Equipo)
-* [Documento del proyecto](Carpeta1/Documento-del-proyecto)
+* [Modelo de portada](Chicharrones-hub-1/Modelo-de-portada)
+* [Diario del equipo](Chicharrones-hub-1/Diario-del-Equipo)
+* [Documento del proyecto](Chicharrones-hub-1/Documento-del-proyecto)
+
+# Políticas

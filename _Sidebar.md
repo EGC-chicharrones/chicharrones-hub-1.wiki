@@ -1,6 +1,6 @@
 # Chicharrones-hub-1
 
-* [Portada chicharrones hub 1](Portada chicharrones-hub-1)
+* [Portada chicharrones hub 1](Portada-chicharrones-hub-1)
 * [Diario del equipo](Chicharrones-hub-1/Diario-del-Equipo)
 * [Documento del proyecto](Chicharrones-hub-1/Documento-del-proyecto)
 

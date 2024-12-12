@@ -1,14 +1,15 @@
 # Chicharrones-hub-1
 
 * [Portada chicharrones hub 1](Portada-chicharrones-hub-1)
-* [Diario del equipo](Chicharrones-hub-1/Diario-del-Equipo)
-* [Documento del proyecto](Chicharrones-hub-1/Documento-del-proyecto)
+* [Diario del equipo chicharrones hub 1](Diario-del-equipo-chicharrones-hub-1)
+* [Documento del proyecto chicharrones hub 1](Documento-del-proyecto-chicharrones-hub-1)
 
 # Chicharrones-hub-2
 
-* [Modelo de portada](Chicharrones-hub-1/Modelo-de-portada)
-* [Diario del equipo](Chicharrones-hub-1/Diario-del-Equipo)
-* [Documento del proyecto](Chicharrones-hub-1/Documento-del-proyecto)
+* [Portada chicharrones hub 2](Portada-chicharrones-hub-2)
+* [Diario del equipo chicharrones hub 2](Diario-del-equipo-chicharrones-hub-2)
+* [Documento del proyecto chicharrones hub 2](Documento-del-proyecto-chicharrones-hub-2)
+
 
 # Políticas
 * [Política de commits](Política-de-commits)

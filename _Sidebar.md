@@ -11,4 +11,5 @@
 * [Documento del proyecto](Chicharrones-hub-1/Documento-del-proyecto)
 
 # Políticas
-* [POlítica de commits](Política-de-commits)
+* [Política de commits](Política-de-commits)
+* [Política de issues y pull requests](Política-de-issues-y-pull-requests)

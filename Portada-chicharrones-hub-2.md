@@ -6,12 +6,12 @@
 
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [Blanquero Blanco, Ignacio](https://github.com/ignblabla) | [1-10] |
-| [Cabello Martín, Adrián](https://github.com/adrcabmar) | [1-10] |
+| [Blanquero Blanco, Ignacio](https://github.com/ignblabla) | 9 |
+| [Cabello Martín, Adrián](https://github.com/adrcabmar) | 9 |
 | [Carrera Talaverón, María de la Salud](https://github.com/maryycarrera) | 10 |
-| [Montero López, Antonio](https://github.com/antonio-mz) | [1-10] |
-| [Olmo Villegas, Natalia](https://github.com/nataliaaolmo) | [1-10] |
-| [Vargas Jorba, David](https://github.com/vDavidd) | [1-10] |
+| [Montero López, Antonio](https://github.com/antonio-mz) | 9 |
+| [Olmo Villegas, Natalia](https://github.com/nataliaaolmo) | 9 |
+| [Vargas Jorba, David](https://github.com/vDavidd) | 9 |
 
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/EGC-chicharrones/chicharrones-hub-1)

@@ -6,9 +6,12 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
+[Blanquero Blanco, Ignacio](https://github.com/ignblabla) | HH | XX | YY | ZZ | II | Descripción breve 
+[Cabello Martín, Adrián](https://github.com/adrcabmar) | HH | XX | YY | ZZ | II | Descripción breve 
+[Carrera Talaverón, María de la Salud](https://github.com/maryycarrera) | HH | XX | YY | ZZ | II | Descripción breve 
+[Montero López, Antonio](https://github.com/antonio-mz) | HH | XX | YY | ZZ | II | Descripción breve 
+[Olmo Villegas, Natalia](https://github.com/nataliaaolmo) | HH | XX | YY | ZZ | II | Descripción breve 
+[Vargas Jorba, David](https://github.com/vDavidd) | HH | XX | YY | ZZ | II | Descripción breve 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
@@ -21,9 +24,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+* [chicharrones-hub-1](https://github.com/EGC-chicharrones/chicharrones-hub-1): nos hemos coordinado con el grupo chicharrones-hub-1, de manera que el WI de fakenodo se ha hecho en colaboración por los dos grupos, se han compartido los workflows y se han desarrollado las políticas de commits, ramas, issues y pull requests en conjunto. Se comparte el repositorio entre los dos grupos.
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 

@@ -6,21 +6,21 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Blanquero Blanco, Ignacio](https://github.com/ignblabla) | HH | XX | YY | ZZ | II | Descripción breve 
-[Cabello Martín, Adrián](https://github.com/adrcabmar) | HH | XX | YY | ZZ | II | Descripción breve 
-[Carrera Talaverón, María de la Salud](https://github.com/maryycarrera) | HH | XX | YY | ZZ | II | Descripción breve 
-[Montero López, Antonio](https://github.com/antonio-mz) | HH | XX | YY | ZZ | II | Descripción breve 
-[Olmo Villegas, Natalia](https://github.com/nataliaaolmo) | HH | XX | YY | ZZ | II | Descripción breve 
-[Vargas Jorba, David](https://github.com/vDavidd) | HH | XX | YY | ZZ | II | Descripción breve 
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+[Blanquero Blanco, Ignacio](https://github.com/ignblabla) | 60 | XX | YY | ZZ | II | Fakenodo, Download all datasets, Rate datasets
+[Cabello Martín, Adrián](https://github.com/adrcabmar) | 60 | XX | YY | ZZ | II | Search queries, Rate datasets
+[Carrera Talaverón, María de la Salud](https://github.com/maryycarrera) | 60 | XX | YY | ZZ | II | Search queries, Register developer, Anonymize dataset
+[Montero López, Antonio](https://github.com/antonio-mz) | 60 | XX | YY | ZZ | II | AI integration, Register developer, Anonymize dataset
+[Olmo Villegas, Natalia](https://github.com/nataliaaolmo) | 60 | XX | YY | ZZ | II | AI integration, Rate datasets
+[Vargas Jorba, David](https://github.com/vDavidd) | 60 | XX | YY | ZZ | II | Fakenodo, Download all datasets, Register developer, Anonymize dataset
+**TOTAL** | 360  | tXX | tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
-  * Horas: número de horas empleadas en el proyecto
-  * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-  * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-  * Test: solo contar los test realizados por el equipo nuevos
-  * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-  * Work Item: principal WI del que se ha hecho cargo el miembro del proyecto
+  * Horas: número de horas empleadas en el proyecto. Se han atribuido 60 horas a cada miembro debido a que no se utilizó una herramienta de control de tiempo durante el desarrollo del proyecto, por lo que se ha optado por establecer el tiempo como el número de horas requeridas por la asignatura.
+  * Commits: sólo contar los commits hechos por miembros del equipo, no lo commits previos.
+  * LoC (líneas de código): sólo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros.
+  * Test: sólo contar los test nuevos realizados por el equipo.
+  * Issues: sólo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo.
+  * Work Item: principal WI del que se ha hecho cargo el miembro del proyecto.
 
 ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 

@@ -6,12 +6,12 @@
 
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [Avilés Carrera, Francisco](https://github.com/nombredeusuariodegithub) | 9 |
-| [Pérez Manzano, Francisco](https://github.com/nombredeusuariodegithub) | [1-10] |
-| [Pérez Vargas, Diego José](https://github.com/nombredeusuariodegithub) | 10 |
-| [Molins López, Alexis](https://github.com/nombredeusuariodegithub) | [1-10] |
-| [Pizzano Cerrillos, Andrés](https://github.com/nombredeusuariodegithub) | 9 |
-| [Torralba Lanzas, nombre](https://github.com/nombredeusuariodegithub) | [1-10] |
+| [Avilés Carrera, Francisco](https://github.com/franavi) | 9 |
+| [Pérez Manzano, Francisco](https://github.com/franciscoperezus) | [1-10] |
+| [Pérez Vargas, Diego José](https://github.com/dxd-tech) | 10 |
+| [Molins López, Alexis](https://github.com/alemollop) | [1-10] |
+| [Pizzano Cerrillos, Andrés](https://github.com/andpizcer) | 9 |
+| [Torralba Lanzas, nombre](https://github.com/lorenx16) | [1-10] |
 
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/EGC-chicharrones/chicharrones-hub-1) 

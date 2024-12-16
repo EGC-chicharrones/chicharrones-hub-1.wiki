@@ -12,7 +12,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Pérez Vargas, Diego José](https://github.com/dxd-tech) | 60 | XX | YY | ZZ | [7](https://github.com/EGC-chicharrones/chicharrones-hub-1/issues/created_by/DXD-Tech) | Bot integration (Discord), Upload from GitHub / Zip
+[Pérez Vargas, Diego José](https://github.com/dxd-tech) | 60 | XX | YY | ZZ | [7](https://github.com/EGC-chicharrones/chicharrones-hub-1/issues/created_by/DXD-Tech) | Bot integration (Discord) (High) y Upload from GitHub / Zip (Medium)
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 

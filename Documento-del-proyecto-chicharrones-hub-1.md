@@ -4,7 +4,8 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Avilés Carrera, Francisco](https://github.com/franavi) | 60 | [22](https://github.com/EGC-chicharrones/chicharrones-hub-1/graphs/contributors) | [1435](https://github.com/EGC-chicharrones/chicharrones-hub-1/graphs/contributors) | ZZ | [8](https://github.com/EGC-chicharrones/chicharrones-hub-1/issues/created_by/franavi) | Sign up validation (Low) y Advanced filtering (High)
+[Avilés Carrera, Francisco](https://github.com/franavi) | 60 | [22](https://github.com/EGC-chicharrones/chicharrones-hub-1/graphs/contributors) | [1435](https://github.com/EGC-chicharrones/chicharrones-hub-1/graphs/contributors) | [3](https://github.com/EGC-chicharrones/chicharrones-hub-1/commit/098d809401946c132480b29c30fce72431ed9c00), [1](https://github.com/EGC-chicharrones/chicharrones-hub-1/commit/04812ff83bde16fe6db88b48c5640df6b6e61abd) | [8](https://github.com/EGC-chicharrones/chicharrones-hub-1/issues/created_by/franavi) | Sign up validation (Low) y Advanced filtering (High)
+
 [Pérez Manzano, Francisco](https://github.com/franciscoperezus) | HH | XX | YY | ZZ | II | Descripción breve 
 [Pérez Vargas, Diego José](https://github.com/dxd-tech) | HH | XX | YY | ZZ | II | Descripción breve
 [Molins López, Alexis](https://github.com/alemollop) | HH | XX | YY | ZZ | II | Descripción breve 

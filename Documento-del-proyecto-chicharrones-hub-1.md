@@ -12,7 +12,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Pérez Vargas, Diego José](https://github.com/dxd-tech) | HH | XX | YY | ZZ | II | Descripción breve
+[Pérez Vargas, Diego José](https://github.com/dxd-tech) | 60 | XX | YY | ZZ | [7](https://github.com/EGC-chicharrones/chicharrones-hub-1/issues/created_by/DXD-Tech) | Bot integration (Discord), Upload from GitHub / Zip
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
@@ -39,10 +39,13 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Work Item: principal WI del que se ha hecho cargo el miembro del proyecto
 
 ### Integración con otros equipos
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+
+Este proyecto está integrado con el trabajo de [chicharrones-hub-2](https://github.com/EGC-chicharrones/chicharrones-hub-1/wiki/Portada-chicharrones-hub-2). La integración se puede resumir en el uso común de los siguientes elementos del proyecto:
+  * Repositorio: para los dos grupos, el repositorio sobre el cual trabajan es [chicharrones-hub-1](https://github.com/EGC-chicharrones/chicharrones-hub-1).
+  * Políticas: al igual que se ha compartido el repositorio, para mejorar la organización, se ha llegado a un acuerdo para utilizar el mismo formato de commits, issues, pull requests y ramas.
+  * Workflows: los cambios de ambos equipos han estado sometidos a integración continua, despliegue continuo, análisis estático de código y medición del _test coverage_.
+  * Sistema desplegado: la aplicación desarrollada por ambos equipos está disponible en [Render.](https://chicharrones-hub.onrender.com/)
+La integración de chicharrones-hub-1 con chicharrones-hub-2 tuvo lugar no solo por la experiencia previa de trabajo con miembros de ambos, sino también para permitir una evaluación y aprobación de cambios más colaborativa, además de ofrecer la posibilidad de compartir el WI de Fakenodo.
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 

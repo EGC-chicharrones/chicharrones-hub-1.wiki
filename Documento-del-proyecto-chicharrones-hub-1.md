@@ -24,7 +24,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Torralba Lanzas, nombre](https://github.com/lorenx16) | HH | XX | YY | ZZ | II | Descripción breve 
+[Torralba Lanzas, Lorenzo](https://github.com/lorenx16) | HH | XX | YY | ZZ | II | Descripción breve 
 
 TOTAL  | Horas | Commits | LoC | Test | Issues |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 

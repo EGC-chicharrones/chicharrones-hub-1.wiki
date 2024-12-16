@@ -11,7 +11,7 @@
 | [Pérez Manzano, Francisco](https://github.com/franciscoperezus) | [1-10] |
 | [Pérez Vargas, Diego José](https://github.com/dxd-tech) | 10 |
 | [Pizzano Cerrillos, Andrés](https://github.com/andpizcer) | 9 |
-| [Torralba Lanzas, nombre](https://github.com/lorenx16) | [1-10] |
+| [Torralba Lanzas, Lorenzo](https://github.com/lorenx16) | [1-10] |
 
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/EGC-chicharrones/chicharrones-hub-1) 

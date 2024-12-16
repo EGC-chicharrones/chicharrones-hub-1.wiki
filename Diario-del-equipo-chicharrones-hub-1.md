@@ -3,11 +3,12 @@
 * Curso escolar: 2024/2025
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo (en orden alfabético según apellido): 
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+| [Avilés Carrera, Francisco](https://github.com/franavi)
+| [Pérez Manzano, Francisco](https://github.com/franciscoperezus)
+| [Pérez Vargas, Diego José](https://github.com/dxd-tech)
+| [Molins López, Alexis](https://github.com/alemollop)
+| [Pizzano Cerrillos, Andrés](https://github.com/andpizcer)
+| [Torralba Lanzas, nombre](https://github.com/lorenx16)
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: TR

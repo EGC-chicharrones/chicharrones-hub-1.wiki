@@ -26,9 +26,9 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Torralba Lanzas, nombre](https://github.com/lorenx16) | HH | XX | YY | ZZ | II | Descripción breve 
 
-Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
+TOTAL  | Horas | Commits | LoC | Test | Issues |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+**TOTAL** | tHH  | tXX | tYY | tZZ | tII |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto

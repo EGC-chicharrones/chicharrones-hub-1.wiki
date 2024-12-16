@@ -4,7 +4,7 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Avilés Carrera, Francisco](https://github.com/franavi) | HH | XX | YY | ZZ | [8](https://github.com/EGC-chicharrones/chicharrones-hub-1/issues/created_by/franavi) | Sign up validation (Low) y Advanced filtering (High)
+[Avilés Carrera, Francisco](https://github.com/franavi) | 60 | XX | YY | ZZ | [8](https://github.com/EGC-chicharrones/chicharrones-hub-1/issues/created_by/franavi) | Sign up validation (Low) y Advanced filtering (High)
 [Pérez Manzano, Francisco](https://github.com/franciscoperezus) | HH | XX | YY | ZZ | II | Descripción breve 
 [Pérez Vargas, Diego José](https://github.com/dxd-tech) | HH | XX | YY | ZZ | II | Descripción breve
 [Molins López, Alexis](https://github.com/alemollop) | HH | XX | YY | ZZ | II | Descripción breve 

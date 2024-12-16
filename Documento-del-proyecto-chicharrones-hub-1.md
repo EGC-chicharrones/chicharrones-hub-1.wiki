@@ -30,6 +30,31 @@ Este proyecto está integrado con el trabajo de [chicharrones-hub-2](https://git
 La integración de chicharrones-hub-1 con chicharrones-hub-2 tuvo lugar no solo por la experiencia previa de trabajo con miembros de ambos, sino también para permitir una evaluación y aprobación de cambios más colaborativa, además de ofrecer la posibilidad de compartir el WI de Fakenodo.
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
+## Resumen ejecutivo (800 palabras aproximadamente)
+El proyecto desarrollado por chicharrones-hub-1 en conjunto con chicharrones-hub-2 ha tenido, como objetivo principal, el desarrollo de nuevas funcionalidades para el sistema de UVLHub y la aplicación y el aprendizaje de técnicas de gestión de la configuración y trabajo en grupo para optimizar los procesos de desarrollo, pruebas y entrega de software.
+
+Uno de los puntos principales que destaca en la integración de los dos grupos es el acuerdo para seguir políticas y convenciones de commits, pull requests, issues y ramas. Esto hizo que fueran más legibles y comprensibles y establecieron unos requisitos mínimos para asegurar que cada una de ellas tuviera sentido y aportara algo al proyecto. Destacamos los mecanismos que se han usado para esta gestión:
+* **Ramas:** la rama main se usa como principal, pero para realizar cambios sobre ella, se debe aprobar una pull request previamente (es decir, es una rama protegida). Las ramas se nombran según si representan una característica, una solución a un bug o una respuesta a una solicitud de cambio. Así, era más fácil identificar los objetivos de los commits realizados y enlazarlas a pull requests.
+* **Commits:** el uso de Conventional Commits, con la obligación de incluir el identificador de la issue a la que pertenece, se hizo para aprovechar los mecanismos que tiene GitHub para enlazar commits e issues.
+* **Issues:** para asegurar que no faltaba información para el desarrollo, se utilizaron plantillas predefinidas para WIs, bugs y cambios.
+* **Pull Requests:** estas debían tener un nombre que coincidiera con el de la issue que le dio origen.
+
+Todo esto permitió una mejor gestión, identificación y respuesta a los cambios y las nuevas funcionalidades que se añadían a la aplicación.
+
+El uso de workflows como parte de las tareas automáticas demostró que no solo es posible automatizar muchas tareas en el desarrollo, como la ejecución de tests, el análisis del código fuente y el despliegue, sino que esto permite aumentar la garantía que tiene el equipo del correcto funcionamiento de su software.
+
+Las tareas que fueron automatizadas mediante workflows son las siguientes:
+* **Ejecución de tests:** se ejecuta el conjunto de los tests detectados por pytests (unitarios y de interfaz con Selenium). Se devuelve el resultado: si todo está en orden, el sistema ha pasado las pruebas. En caso contrario, se muestra un aviso y la salida del programa.
+* **Análisis de código:** el proyecto de chicharrones-hub ha hecho uso de herramientas de _linting_ para detectar malos olores y no conformidad con los estándares de estilo de Python. Esta tarea es importante ya que, si los errores menores son frecuentes, puede indicar la presencia de un fallo mucho mayor.
+* **Evaluación de sintaxis:** todos los commits debían seguir el formato de Conventional Commits. Esto facilita su comprensión.
+* **Integración continua:** el equipo ha hecho uso de Codacy, una herramienta de CI, para permitir la detección temprana de errores y la evaluación de métricas relacionadas con el código fuente.
+    * **Test coverage:** como alternativa a esta herramienta, Coveralls ofrece una manera más directa de conocer el porcentaje de líneas de código que están cubiertas por tests. Conocer esto permite ver en qué ficheros del código fuente es más probable encontrar bugs. 
+* **Despliegue continuo en Render:** un proceso más eficaz que empaquetar los cambios y desplegarlos manualmente en otro sistema.
+
+Los resultados de la ejecución de estas tareas automáticas han permitido acelerar el proceso de revisión e integración de cambios considerablemente, además de apoyar la toma de decisiones. Por ejemplo, si en una pull request fallaba un test, se le pedía al creador de la misma que revisara su contribución y realizara las correcciones necesarias para eliminar las causas de este error.
+
+
+
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
 
 ### Descripción del sistema (1.500 palabras aproximadamente)

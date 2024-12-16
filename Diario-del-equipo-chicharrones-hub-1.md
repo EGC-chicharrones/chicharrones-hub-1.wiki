@@ -13,7 +13,7 @@
 
 [Pizzano Cerrillos, Andrés](https://github.com/andpizcer)
 
-[Torralba Lanzas, nombre](https://github.com/lorenx16)
+[Torralba Lanzas, Lorenzo](https://github.com/lorenx16)
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: TR

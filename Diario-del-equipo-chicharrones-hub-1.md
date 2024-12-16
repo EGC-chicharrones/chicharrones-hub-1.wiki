@@ -4,10 +4,15 @@
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo (en orden alfabético según apellido): 
 [Avilés Carrera, Francisco](https://github.com/franavi)
+
 [Pérez Manzano, Francisco](https://github.com/franciscoperezus)
+
 [Pérez Vargas, Diego José](https://github.com/dxd-tech)
+
 [Molins López, Alexis](https://github.com/alemollop)
+
 [Pizzano Cerrillos, Andrés](https://github.com/andpizcer)
+
 [Torralba Lanzas, nombre](https://github.com/lorenx16)
 
 # Resumen de total de reuniones empleadas en el equipo

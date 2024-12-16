@@ -5,29 +5,11 @@
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Avilés Carrera, Francisco](https://github.com/franavi) | 60 | [22](https://github.com/EGC-chicharrones/chicharrones-hub-1/graphs/contributors) | [1435](https://github.com/EGC-chicharrones/chicharrones-hub-1/graphs/contributors) | [3](https://github.com/EGC-chicharrones/chicharrones-hub-1/commit/098d809401946c132480b29c30fce72431ed9c00), [1](https://github.com/EGC-chicharrones/chicharrones-hub-1/commit/04812ff83bde16fe6db88b48c5640df6b6e61abd) | [8](https://github.com/EGC-chicharrones/chicharrones-hub-1/issues/created_by/franavi) | Sign up validation (Low) y Advanced filtering (High)
-
-Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
-------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |
 [Pérez Manzano, Francisco](https://github.com/franciscoperezus) | HH | XX | YY | ZZ | II | Descripción breve
-
-Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
-------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Pérez Vargas, Diego José](https://github.com/dxd-tech) | 60 | XX | YY | ZZ | [7](https://github.com/EGC-chicharrones/chicharrones-hub-1/issues/created_by/DXD-Tech) | Bot integration (Discord) (High) y Upload from GitHub / Zip (Medium)
-
-Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
-------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Molins López, Alexis](https://github.com/alemollop) | HH | XX | YY | ZZ | II | Descripción breve 
-
-Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
-------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Pizzano Cerrillos, Andrés](https://github.com/andpizcer) | HH | XX | YY | ZZ | II | Descripción breve 
-
-Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
-------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Torralba Lanzas, Lorenzo](https://github.com/lorenx16) | HH | XX | YY | ZZ | II | Descripción breve 
-
-TOTAL  | Horas | Commits | LoC | Test | Issues |
-------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 

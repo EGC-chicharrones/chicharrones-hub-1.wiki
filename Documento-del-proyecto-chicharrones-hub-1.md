@@ -1,4 +1,4 @@
-### Indicadores del proyecto
+![s](/home/fran/Imágenes/Capturas de pantalla)### Indicadores del proyecto
 
 (_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
 

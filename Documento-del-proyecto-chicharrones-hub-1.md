@@ -30,8 +30,15 @@ Este proyecto está integrado con el trabajo de [chicharrones-hub-2](https://git
 La integración de chicharrones-hub-1 con chicharrones-hub-2 tuvo lugar no solo por la experiencia previa de trabajo con miembros de ambos, sino también para permitir una evaluación y aprobación de cambios más colaborativa, además de ofrecer la posibilidad de compartir el WI de Fakenodo.
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
-## Resumen ejecutivo (800 palabras aproximadamente)
 El proyecto desarrollado por chicharrones-hub-1 en conjunto con chicharrones-hub-2 ha tenido, como objetivo principal, el desarrollo de nuevas funcionalidades para el sistema de UVLHub y la aplicación y el aprendizaje de técnicas de gestión de la configuración y trabajo en grupo para optimizar los procesos de desarrollo, pruebas y entrega de software.
+
+El equipo chicharrones-hub-1 se ha encargado del desarrollo de los siguientes work items, que enriquecen la experiencia del usuario de UVLHub:
+  * Bot integration (telegram, discord..) (High): creación de un bot para una app de mensajería instantánea que lleva funcionalidades de ULVHub a las mismas.
+  * Advanced filtering (High): filtrado de datasets por el número de características, restricciones y otras propiedades específicas de sus modelos UVL.
+  * Download in different formats (Medium): descargar modelos o datasets enteros en otros formatos (como dimacs).
+  * Upload from GitHub / Zip (Medium): en el proceso de creación de un dataset, permitir al usuario subir modelos UVL desde un archivo .zip o desde un repositorio de GitHub público.
+  * Sign up validation (Low): en el registro de usuario, requerir confirmación por email antes de permitir el inicio de sesión del nuevo usuario.
+  * View user profile (Low): el usuario puede hacer clic en el perfil de otro usuario para ver únicamente los datasets que ha subido.
 
 Uno de los puntos principales que destaca en la integración de los dos grupos es el acuerdo para seguir políticas y convenciones de commits, pull requests, issues y ramas. Esto hizo que fueran más legibles y comprensibles y establecieron unos requisitos mínimos para asegurar que cada una de ellas tuviera sentido y aportara algo al proyecto. Destacamos los mecanismos que se han usado para esta gestión:
 * **Ramas:** la rama main se usa como principal, pero para realizar cambios sobre ella, se debe aprobar una pull request previamente (es decir, es una rama protegida). Las ramas se nombran según si representan una característica, una solución a un bug o una respuesta a una solicitud de cambio. Así, era más fácil identificar los objetivos de los commits realizados y enlazarlas a pull requests.
@@ -41,10 +48,15 @@ Uno de los puntos principales que destaca en la integración de los dos grupos e
 
 Todo esto permitió una mejor gestión, identificación y respuesta a los cambios y las nuevas funcionalidades que se añadían a la aplicación.
 
+A lo largo del desarrollo, ha sido fundamental el diseño y la implementación de distintos tipos de pruebas, para garantizar el funcionamiento esperado de la aplicación. Indentificamos las siguientes clasificaciones:
+* **Unitarias:** se centran en probar funcionalidad aislada del proyecto, como la lógica de métodos, servicios o repositorios específicos. Se ejecutan con pytest.
+* **Interfaz:** simulan la interacción de un usuario con la aplicación web, simulando búsqueda de elementos, clics y pulsaciones de teclas. Se ejecutan con pytest.
+* **Rendimiento:** ponen a pruebas las capacidades de acceso concurrente y simultáneo de numerosos usuarios a la vez. Se ejecutan con Locust. 
+
 El uso de workflows como parte de las tareas automáticas demostró que no solo es posible automatizar muchas tareas en el desarrollo, como la ejecución de tests, el análisis del código fuente y el despliegue, sino que esto permite aumentar la garantía que tiene el equipo del correcto funcionamiento de su software.
 
-Las tareas que fueron automatizadas mediante workflows son las siguientes:
-* **Ejecución de tests:** se ejecuta el conjunto de los tests detectados por pytests (unitarios y de interfaz con Selenium). Se devuelve el resultado: si todo está en orden, el sistema ha pasado las pruebas. En caso contrario, se muestra un aviso y la salida del programa.
+Las tareas que fueron automatizadas mediante workflows de GitHub son las siguientes:
+* **Ejecución de tests:** se ejecuta el conjunto de los tests detectados por pytest. Se devuelve el resultado: si todo está en orden, el sistema ha pasado las pruebas. En caso contrario, se muestra un aviso y la salida del programa.
 * **Análisis de código:** el proyecto de chicharrones-hub ha hecho uso de herramientas de _linting_ para detectar malos olores y no conformidad con los estándares de estilo de Python. Esta tarea es importante ya que, si los errores menores son frecuentes, puede indicar la presencia de un fallo mucho mayor.
 * **Evaluación de sintaxis:** todos los commits debían seguir el formato de Conventional Commits. Esto facilita su comprensión.
 * **Integración continua:** el equipo ha hecho uso de Codacy, una herramienta de CI, para permitir la detección temprana de errores y la evaluación de métricas relacionadas con el código fuente.
@@ -53,9 +65,7 @@ Las tareas que fueron automatizadas mediante workflows son las siguientes:
 
 Los resultados de la ejecución de estas tareas automáticas han permitido acelerar el proceso de revisión e integración de cambios considerablemente, además de apoyar la toma de decisiones. Por ejemplo, si en una pull request fallaba un test, se le pedía al creador de la misma que revisara su contribución y realizara las correcciones necesarias para eliminar las causas de este error.
 
-
-
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
+Cabe destacar que el despliegue de la aplicación, además de realizarse en Render, está disponible en contenedores Docker. Las imágenes se encuentran publicadas en Docker Hub e incluyen sus dependencias y puertos expuestos. Esto permite un despliegue sencillo, sin necesidad de realizar una configuración adicional extensiva.
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 

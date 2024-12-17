@@ -24,9 +24,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
 * [chicharrones-hub-1](https://github.com/EGC-chicharrones/chicharrones-hub-1): nos hemos coordinado con el grupo chicharrones-hub-1, de manera que el WI de fakenodo se ha hecho en colaboración por los dos grupos, se han compartido los workflows y se han desarrollado las políticas de commits, ramas, issues y pull requests en conjunto. Se comparte el repositorio entre los dos grupos.
 
-## Resumen ejecutivo (800 palabras aproximadamente)
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
-
+## Resumen ejecutivo
 ### Descripción del sistema
 El sistema desarrollado por el grupo de chicharrones-hub-2 va a ser descrito desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas.
 
@@ -46,8 +44,16 @@ Se trata de un comportamiento puramente emulado, es decir, no interactúa con Ze
 
 La funcionalidad **Download dataset** se activa al hacer clic en el botón "Download All", ubicado en el menú de inicio. Al presionarlo, se descargan todos los archivos cargados hasta ese momento, abarcando todos los formatos disponibles en uvlhub.
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
+### Visión global del proceso de desarrollo
+La gestión y seguimiento del código fuente se ha realizado estableciendo una política de commits, issues, pull requests y ramas. Estas políticas están reflejadas en la wiki del repositorio. También se implementaron workflows para la integración (codacy, commits syntax checker, coverall, python lint, tests) y el despliegue continuo (render), que se pueden ver en el directorio `/.github/workflows`. Tanto las políticas como los workflows se decidieron en conjunto entre chicharrones-hub-1 y chicharrones-hub-2, y todos ellos son aplicables al proyecto compartido entre ambos grupos.
+
+El procedimiento a seguir para implementar un nuevo cambio sería el siguiente:
+1. Crear una issue. Esta debe redactarse utilizando una de las plantillas establecidas para ello, que pueden ser de tipo Bug Report, Change Request o Work Item. La issue creada debe asociarse al proyecto [Chicharrones-hub](https://github.com/orgs/EGC-chicharrones/projects/1). Se le debe asociar un estado (Not started, Planning, Building, Testing, Complete) y una prioridad (Low, Medium, High, Critical). Se debe asignar la issue a un colaborador del repositorio como mínimo. El estado de una nueva issue debería ser Not started.
+2. Crear una rama a partir de la rama `main` para resolver la issue. Esta rama debe nombrarse según se indica en la [política de ramas](https://github.com/EGC-chicharrones/chicharrones-hub-1/wiki/Pol%C3%ADtica-de-ramas) de la wiki. También habrá que cambiar el estado de la issue a Planning, Building o Testing según corresponda.
+3. Una vez se hayan implementado los cambios, se ha de crear una pull request hacia la rama `main` de chicharrones-hub-1. Esta PR debe nombrarse según se indica en la [política de pull requests](https://github.com/EGC-chicharrones/chicharrones-hub-1/wiki/Pol%C3%ADtica-de-issues-y-pull-requests) de la wiki. Se debe enlazar la pull request con la issue que resuelve.
+4. Otro desarrollador debe aprobar los cambios de la PR. Una vez se haya hecho esto, y si todos los workflows funcionan correctamente, se podrá mergear la PR con la rama `main`.
+5. La rama deberá ser borrada tras el merge.
+6. Comprobar que la issue se ha cerrado correctamente. Si no es el caso, cerrarla manualmente.
 
 ### Entorno de desarrollo
 Para el desarrollo del proyecto, se utilizó Python en versiones 3.12 o superiores, las cuales pueden ser instaladas desde la página oficial de Python [aquí](https://www.python.org/downloads/release/python-3120/). En cuanto al desarrollo de la aplicación, se empleó Flask v3.0.3. Para las pruebas con Selenium, se utilizó Chrome Web Driver v4.27.0, y para la revisión de la estructura del código, se hizo uso de flake8 v7.1.0. Todos los integrantes del grupo trabajaron en un entorno común, el cual está definido en el archivo requirements.txt. Este entorno puede ser instalado fácilmente ejecutando el siguiente comando -> pip install -r requirements.txt. 

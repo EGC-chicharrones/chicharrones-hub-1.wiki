@@ -231,7 +231,7 @@ El sistema interactúa con los siguientes subsistemas:</p>
 <p>La configuración del entorno, la automatización mediante CI/CD y el uso de herramientas modernas como Docker garantizan que el sistema sea escalable, fácil de instalar y mantener. La documentación clara y los procesos bien definidos facilitan la incorporación de nuevos desarrolladores y la expansión del proyecto.</p></body></html> 
 
 ### Ejercicio de propuesta de cambio
-Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+Se implementará una nueva opción en el menú de la izquierda de la aplicación web. Esta, al ser pulsada, mostrará los 3 datasets con mejores valoraciones por parte de los usuarios. Para su implementación, seguiremos la gestión del código fuente explicada en las políticas. Cada integrante del equipo hará cooperará para ello.
 
 ### Conclusiones y trabajo futuro
 Hemos completado con éxito los Work Items propuestos, integrando nuevas funcionalidades en el sistema UVLHub que enriquecen la experiencia del usuario. Entre estas funcionalidades destacan la integración de un bot, la implementación de filtros avanzados, opciones de descarga y subida en distintos formatos, validación de registro por correo electrónico y la visualización de perfiles de usuario. Cada uno de estos desarrollos ha sido verificado y probado para garantizar su correcto funcionamiento e integración en el sistema.

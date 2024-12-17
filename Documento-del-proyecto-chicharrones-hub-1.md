@@ -107,6 +107,12 @@ En el frontend solo se ha modificado el cambio de botón a dropdown.
 
 **_Upload from GitHub / Zip (Medium):_**
 
+El objetivo de este WI era proporcionar nuevos mecanismos para la importación de modelos UVL a la hora de subir datasets.
+
+La subida de un zip se hace al igual que la subida de un archivo UVL. El selector de archivos ahora admite tanto .uvl como .zip. En el caso de que se suba un zip, se iniciará un desempaquetamiento de todos los archivos del zip al directorio temporal del usuario. Solo serán importados los archivos con extensión .uvl, el programa ignorará el resto. A partir de aquí, se puede editar cada uno como si fuera un archivo UVL subido individualmente. Esta implementación reutilizó el método de subida de archivo UVL que ya se encontraba disponible para simplificar el proceso de lectura de archivos locales y zips. 
+
+La subida desde GitHub se hace mediante un botón debajo del selector de archivos que, una vez pulsado, muestra un modal que pide al usuario la dirección en la que se encuentra un archivo UVL de un repositorio **público**. Una vez introducida, si esta es válida (es decir, que sigue el formato de ruta que le corresponde), el sistema realizará una llamada a la API de GitHub para obtener este archivo en formato texto. Si la subida tuvo éxito, este se almacena en el directorio local y aparece en el listado de archivos subidos. A partir de aquí, se puede editar como si fuera un archivo UVL subido localmente. Si ocurre algún error en la subida, el usuario será informado en el mismo modal.
+
 **_Sign up validation (Low):_**
 
 Este Work Item de dificultad intermedia tiene como objetivo implementar un sistema de validación de correo electrónico cuando un usuario se registra en la plataforma.

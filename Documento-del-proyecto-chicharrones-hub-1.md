@@ -9,7 +9,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [Pérez Vargas, Diego José](https://github.com/dxd-tech) | 60 | [25](https://github.com/EGC-chicharrones/chicharrones-hub-1/commits?author=DXD-Tech) | [1394](https://github.com/EGC-chicharrones/chicharrones-hub-1/graphs/contributors) | [2](https://github.com/EGC-chicharrones/chicharrones-hub-1/commit/99274e37ca9566eed6c51f2fc25f56230e24ee0f), [5](https://github.com/EGC-chicharrones/chicharrones-hub-1/commit/9eca313669c4da331e7017789ac020627885fc56), [4](https://github.com/EGC-chicharrones/chicharrones-hub-1/commit/59a2a89c57898129947b19cef51a98dd087cce7a) | [7](https://github.com/EGC-chicharrones/chicharrones-hub-1/issues/created_by/DXD-Tech) | Bot integration (telegram, discord..) (High) y Upload from GitHub / Zip (Medium)
 [Molins López, Alexis](https://github.com/alemollop) | 60 | XX | YY | ZZ | II | Descripción breve 
 [Pizzano Cerrillos, Andrés](https://github.com/andpizcer) | HH | XX | YY | ZZ | II | Descripción breve 
-[Torralba Lanzas, Lorenzo](https://github.com/lorenx16) | HH | XX | YY | ZZ | II | Descripción breve 
+[Torralba Lanzas, Lorenzo](https://github.com/lorenx16) | 60 | [13](https://github.com/EGC-chicharrones/chicharrones-hub-1/commits?author=lorenx16) | [435](https://github.com/EGC-chicharrones/chicharrones-hub-1/graphs/contributors) | [1](https://github.com/EGC-chicharrones/chicharrones-hub-1/commit/59423531fcc216dbbbeafd3066ce4123a84459ac), [8](https://github.com/EGC-chicharrones/chicharrones-hub-1/commit/d8b32700efe686ecd52768aa29faeefdc1d490cf) | [1](https://github.com/EGC-chicharrones/chicharrones-hub-1/issues/created_by/lorenx16) | Upload from GitHub / Zip (Medium) y Download in different formats (Medium) 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
@@ -185,13 +185,13 @@ Asegúrate de tener instaladas las siguientes herramientas en tu sistema:</p>
 <p><strong>Integración Continua y Despliegue Continuo (CI/CD)</strong><br>
 Se ha implementado un pipeline automatizado para asegurar la calidad del código, las pruebas y el despliegue eficiente del sistema. El flujo de trabajo incluye los siguientes pasos:</p>
 <ol>
-<li><strong>Commit Validator</strong>: Verificación automática de los commits para asegurar el cumplimiento de las convenciones de mensajes y calidad.</li>
-<li><strong>Lint</strong>: Uso de herramientas como Flake8 y Black para análisis estático y formateo automático del código.</li>
-<li><strong>Codacy</strong>: Análisis automático del código fuente para identificar errores, problemas de seguridad y estándares de calidad.</li>
-<li><strong>Run Tests</strong>: Ejecución de pruebas unitarias y de integración con herramientas como pytest. Las pruebas se ejecutan automáticamente en cada <em>push</em> o <em>pull request</em>.</li>
-<li><strong>PR Agent Approval</strong>: Revisión automatizada de pull requests mediante agentes que verifican las pruebas y el análisis de calidad.</li>
-<li><strong>Publicar Imágenes Docker</strong>: Se generan imágenes Docker a partir del código validado y se publican automáticamente en Docker Hub.</li>
-<li><strong>Despliegue en Render</strong>: Automatización del despliegue en la plataforma Render, asegurando alta disponibilidad y accesibilidad.</li>
+    <li><strong>Codacy CI</strong>: Análisis continuo del código con Codacy para identificar errores, problemas de seguridad y desviaciones de calidad.</li>
+    <li><strong>Commit Syntax Checker</strong>: Validación automática de mensajes de commit para garantizar consistencia y cumplimiento de las convenciones.</li>
+    <li><strong>Deploy to Render</strong>: Automatización del despliegue en la plataforma Render, asegurando alta disponibilidad y accesibilidad.</li>
+    <li><strong>Python Lint</strong>: Uso de herramientas como Flake8 y Black para análisis estático y formateo automático del código.</li>
+    <li><strong>Run Tests / Pytest</strong>: Ejecución automatizada de pruebas unitarias y de integración con pytest en cada <em>push</em> o <em>pull request</em>.</li>
+    <li><strong>Upload Coverage to Coveralls</strong>: Envío de resultados de cobertura de pruebas a Coveralls para monitorear y mejorar el porcentaje de cobertura.</li>
+    <li><strong>Codacy Static Code Analysis</strong>: Revisión estática del código con Codacy para detectar problemas y garantizar estándares de calidad.</li>
 </ol>
 <p><strong>Subsistemas Relacionados</strong><br>
 El sistema interactúa con los siguientes subsistemas:</p>

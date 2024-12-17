@@ -58,6 +58,9 @@ El grupo propone modificar el archivo `view_dataset.html` para que el botón de 
 
 ### Conclusiones y trabajo futuro
 En resumen, se ha conseguido elaborar con éxito todos los WI propuestos desde la asignatura, conforme se avanzo en el tiempo se mejoró la ejecución de las políticas establecidas, ya que debido a la inexperiencia del grupo en un entorno como el establecido hubo diversas dudas las cuales se solucionaron con éxito alcanzando al final un mayor conocimiento de estas competencias.
+
 En cuanto al entorno social de trabajo, se quiere destacar el buen ambiente en el grupo y la capacidad de cada uno de los integrantes para colaborar con los otros integrantes, también es consecuente con la labor de Project Manager la cual fue asignada y desarrollada efectivamente, y contribuyo a el bien estar del grupo.
+
 También se quiere enfatizar en las lecciones aprendidas tales: Capacidad de trabajo en grupos más grandes, distribución y gestión de trabajo en conjunto, seguimiento de políticas para facilitar la comunicación y entendimiento del trabajo hecho, la creación de test de interfaz como Selenium, y por último y más importante el uso y beneficios de la integración continua en proyectos.
+
 A la hora de proyectos futuros de la asignatura se propone que se trabaje con más herramientas de seguimiento, como las vistas en Procesos Software y Gestión II

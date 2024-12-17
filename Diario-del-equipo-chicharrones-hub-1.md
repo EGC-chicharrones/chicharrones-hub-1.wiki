@@ -31,7 +31,24 @@
 ## ACTA 2024-02
 * Asistentes: todos los integrantes del equipo
 * Acuerdos tomados:
-  * Acuerdo 2024-02-01: Definición de las políticas de ramas, issues, pull requests y commits, acordadas también con chicharrones-hub-2
-  * Acuerdo 2024-02-02: Definición del procedimiento para implementar un cambio, detallando la manera en la que se debe revisar, cuántos miembros del equipo deben revisarlo y acciones a tomar en caso de que este sea denegado, acordado también con chicharrones-hub-2
+  * Acuerdo 2024-02-01: Definición de las políticas de ramas, issues, pull requests y commits, acordadas también con chicharrones-hub-2.
+  * Acuerdo 2024-02-02: Definición del procedimiento para implementar un cambio, detallando la manera en la que se debe revisar, cuántos miembros del equipo deben revisarlo y acciones a tomar en caso de que este sea denegado, acordado también con chicharrones-hub-2.
   * Acuerdo 2024-02-03: Establecimiento de los mecanismos de despliegue e integración continua, acordado también con chicharrones-hub-2.
+
+## ACTA 2024-03
+* Asistentes: todos los integrantes del equipo
+* Acuerdos tomados:
+  * Acuerdo 2024-03-01: Acuerdo sobre la realización de los WIs para el entregable 2.
+
+## ACTA 2024-04
+* Asistentes: todos los integrantes del equipo
+* Acuerdos tomados:
+  * Acuerdo 2024-04-01: Modificación de 2 de nuestros WIs porque coincidían con los de chicharrones-hub-2.
+  * Acuerdo 2024-04-02: Acuerdo sobre la realización de los WIs para el entregable 3.
+
+
+
+
+
+
 

@@ -90,7 +90,9 @@ _Upload from GitHub / Zip (Medium):_
 
 _Sign up validation (Low):_
 
-_View user profile (Low):_
+_View user profile (Low):_ 
+
+Este WI consiste en la visualización de la información pública de un perfil de otro usuario, con prioridad en mostrar los datasets que el usuario haya subido a la base de datos. Esta funcionalidad está presente tanto para usuarios registrados como aquellos no registrados. Para la realización de esto se utilizó de base el perfil propio del un usuario y se modificó para buscar los datos de un usuario, quitando en el proceso todo aquella información privada, siendo estos datasets no sincronizados y datasets que el usuario había hecho y estaban determinados como anónimos. 
 
 ### Visión global del proceso de desarrollo
 El proceso de desarrollo adoptado en este proyecto integra enfoques modernos para la gestión del ciclo de vida del software, combinado con herramientas que fomentan la colaboración. Este modelo asegura un desarrollo ágil, organizado y escalable, desde la planificación inicial hasta la implementación de cambios en producción. A continuación, se describen los aspectos fundamentales del proceso y su integración con las herramientas utilizadas.

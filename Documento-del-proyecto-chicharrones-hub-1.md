@@ -234,4 +234,8 @@ El sistema interactúa con los siguientes subsistemas:</p>
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
 ### Conclusiones y trabajo futuro
-Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+Hemos completado con éxito los Work Items propuestos, integrando nuevas funcionalidades en el sistema UVLHub que enriquecen la experiencia del usuario. Entre estas funcionalidades destacan la integración de un bot, la implementación de filtros avanzados, opciones de descarga y subida en distintos formatos, validación de registro por correo electrónico y la visualización de perfiles de usuario. Cada uno de estos desarrollos ha sido verificado y probado para garantizar su correcto funcionamiento e integración en el sistema.
+
+A lo largo del desarrollo del proyecto, hemos adquirido conocimientos sólidos en gestión del código fuente, implementación de integración y despliegue continuo (CI/CD) y automatización de tareas mediante workflows. El uso de herramientas como GitHub Actions, Codacy y Coveralls nos ha permitido asegurar la calidad del código, la detección temprana de errores y la cobertura adecuada de pruebas, optimizando el flujo de trabajo del equipo.
+
+Por último, este proyecto nos ha brindado la oportunidad de coordinarnos y colaborar eficazmente en un grupo grande, utilizando estrategias de ramificación organizadas y convenciones de commits y pull requests. Esto nos ha permitido desarrollar un sistema de manera ordenada y escalable, fomentando la comunicación y la toma de decisiones conjunta.

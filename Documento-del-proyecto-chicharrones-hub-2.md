@@ -4,13 +4,13 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Blanquero Blanco, Ignacio](https://github.com/ignblabla) | 60 | 28 | 1789++ 613-- | 7 | 6 | Fakenodo, Download all datasets, Rate datasets
+[Blanquero Blanco, Ignacio](https://github.com/ignblabla) | 60 | 30 | 1801++ 625-- | 7 | 7 | Fakenodo, Download all datasets, Rate datasets
 [Cabello Martín, Adrián](https://github.com/adrcabmar) | 60 | 18 | 1619++ 1299-- | 14 | 1 | Search queries, Rate datasets
 [Carrera Talaverón, María de la Salud](https://github.com/maryycarrera) | 60 | 33 | 1071++ 368-- | 8 | 14 | Search queries, Register developer, Anonymize dataset
-[Montero López, Antonio](https://github.com/antonio-mz) | 60 | 11 | 861++ 117-- | 7 | 5 | AI integration, Register developer, Anonymize dataset
+[Montero López, Antonio](https://github.com/antonio-mz) | 60 | 15 | 1324++ 588-- | 7 | 5 | AI integration, Register developer, Anonymize dataset
 [Olmo Villegas, Natalia](https://github.com/nataliaaolmo) | 60 | 15 | 1507++ 531-- | 9 | 6 | AI integration, Rate datasets
 [Vargas Jorba, David](https://github.com/vDavidd) | 60 | 32 | 931++ 436-- | 7 | 5 | Fakenodo, Download all datasets, Register developer, Anonymize dataset
-**TOTAL** | 360  | tXX | tYY | tZZ | tII | Descripción breve 
+**TOTAL** | 360  | 143 | 8253++ 3847-- | 52 | 38 | -
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto. Se han atribuido 60 horas a cada miembro debido a que no se utilizó una herramienta de control de tiempo durante el desarrollo del proyecto, por lo que se ha optado por establecer el tiempo como el número de horas requeridas por la asignatura.

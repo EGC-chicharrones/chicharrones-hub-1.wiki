@@ -82,13 +82,13 @@ En cuanto a cambios en la arquitectura del proyecto, se añadió un nuevo direct
 
 Desde el punto de vista del usuario, el bot sirve como una interfaz alternativa a la ofrecida en la aplicación web, solo que lo puede usar desde un servidor de Discord en el que esté instalado o, alternativamente, desde sus mensajes directos. Las funcionalidades de UVLHub ofrecidas son listar los 5 últimos datasets subidos (como en la página principal), buscar datasets por distintos criterios como nombre, autor, ORCID o tags (como en la página Explore) y descargar los modelos UVL de un dataset en formato Zip al introducir su ID. En las búsquedas de datasets, se muestran páginas de resultados, en las cuales se pueden ver información de cada dataset, incluyendo título, descripción, autor, DOI y calificación.
 
-_Advanced filtering (High):_
+**_Advanced filtering (High):_**
 
-_Download in different formats (Medium):_
+**_Download in different formats (Medium):_**
 
-_Upload from GitHub / Zip (Medium):_
+**_Upload from GitHub / Zip (Medium):_**
 
-_Sign up validation (Low):_
+**_Sign up validation (Low):_**
 
 Este Work Item de dificultad intermedia tiene como objetivo implementar un sistema de validación de correo electrónico cuando un usuario se registra en la plataforma.
 
@@ -104,7 +104,7 @@ Por último, se realizaron ajustes en el frontend para mostrar mensajes claros a
 
 Con esta implementación, garantizamos que solo los usuarios con un correo electrónico válido y verificado puedan acceder a la plataforma.
 
-_View user profile (Low):_ 
+**_View user profile (Low):_**
 
 Este WI consiste en la visualización de la información pública de un perfil de otro usuario, con prioridad en mostrar los datasets que el usuario haya subido a la base de datos. Esta funcionalidad está presente tanto para usuarios registrados como aquellos no registrados. Para la realización de esto se utilizó de base el perfil propio del un usuario y se modificó para buscar los datos de un usuario, quitando en el proceso todo aquella información privada, siendo estos datasets no sincronizados y datasets que el usuario había hecho y estaban determinados como anónimos. 
 

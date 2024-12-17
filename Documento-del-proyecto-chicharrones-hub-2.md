@@ -56,7 +56,7 @@ Para el desarrollo del proyecto, se utilizó Python en versiones 3.12 o superior
 El grupo propone modificar el archivo `view_dataset.html` para que el botón de descargar datasets diga "Download all datasets" en lugar de "Download all".
 
 ### Conclusiones y trabajo futuro
-En resumen, se ha conseguido elaborar con éxito todos los WI propuestos desde la asignatura, conforme se avanzo en el tiempo se mejoró la ejecución de las políticas establecidas, ya que debido a la inexperiencia del grupo en un entorno como el establecido hubo diversas dudas las cuales se solucionaron con éxito alcanzando al final un mayor conocimiento de estas competencias.
+En resumen, se ha conseguido elaborar con éxito todos los WI propuestos desde la asignatura, conforme se avanzó en el tiempo se mejoró la ejecución de las políticas establecidas, ya que debido a la inexperiencia del grupo en un entorno como el establecido hubo diversas dudas las cuales se solucionaron con éxito alcanzando al final un mayor conocimiento de estas competencias.
 
 En cuanto al entorno social de trabajo, se quiere destacar el buen ambiente en el grupo y la capacidad de cada uno de los integrantes para colaborar con los otros integrantes, también es consecuente con la labor de Project Manager la cual fue asignada y desarrollada efectivamente, y contribuyo a el bien estar del grupo.
 

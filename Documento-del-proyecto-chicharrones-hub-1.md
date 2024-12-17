@@ -74,7 +74,7 @@ Los cambios realizados en el proyecto por parte del equipo chicharrones-hub-1 so
 
 **Work Items:**
 
-_Bot integration (telegram, discord..) (High):_
+**_Bot integration (telegram, discord..) (High):_**
 
 Este WI consiste en la creación de un bot que lleve funcionalidad de UVLHub a una aplicación de mensajería. En nuestro caso, la opción escogida fue Discord, debido a la familiaridad del equipo con la plataforma. Para crear el bot, se instaló la biblioteca discord.py y fue incluida en el archivo requirements.txt para así asegurar que estaría incorporada en los entornos virtuales del equipo y que sería instalada automáticamente a la hora de desplegar sistemas mediante workflows. Tanto este equipo como chicharrones-hub-2 recibió una clave de acceso al bot (_token_) por un canal de comunicación interno, debido a que esta es información confidencial que no se debe incluir en el repositorio. Esta clave se debe añadir al archivo de entorno de desarrollo (.env) para poder ejecutar el bot.
 

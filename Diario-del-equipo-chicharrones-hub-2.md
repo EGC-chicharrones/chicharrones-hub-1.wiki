@@ -3,18 +3,19 @@
 * Curso escolar: 2024/2025
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo (en orden alfabético según apellido): 
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+* [Blanquero Blanco, Ignacio](https://github.com/ignblabla)
+* [Cabello Martín, Adrián](https://github.com/adrcabmar)
+* [Carrera Talaverón, María de la Salud](https://github.com/maryycarrera)
+* [Montero López, Antonio](https://github.com/antonio-mz)
+* [Olmo Villegas, Natalia](https://github.com/nataliaaolmo)
+* [Vargas Jorba, David](https://github.com/vDavidd)
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: TR
-* Total de reuniones presenciales: TRP
-* Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
-* Total de tiempo empleado en reuniones virtuales: TTRP
+* Total de reuniones: 3
+* Total de reuniones presenciales: 0
+* Total de reuniones virtuales: 3
+* Total de tiempo empleado en reuniones presenciales: 0 minutos
+* Total de tiempo empleado en reuniones virtuales: 1 hora 30 minutos
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2024-01

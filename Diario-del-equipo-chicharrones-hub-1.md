@@ -16,11 +16,11 @@
 [Torralba Lanzas, Lorenzo](https://github.com/lorenx16)
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: TR
+* Total de reuniones: 6
 * Total de reuniones presenciales: 1
-* Total de reuniones virtuales: TRV
+* Total de reuniones virtuales: 5
 * Total de tiempo empleado en reuniones presenciales: 1,5 horas
-* Total de tiempo empleado en reuniones virtuales: TTRP
+* Total de tiempo empleado en reuniones virtuales: 15 horas
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2024-01

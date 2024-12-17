@@ -9,7 +9,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [Carrera Talaverón, María de la Salud](https://github.com/maryycarrera) | 60 | 30 | 970++ 357-- | 6 | 14 | Search queries, Register developer, Anonymize dataset
 [Montero López, Antonio](https://github.com/antonio-mz) | 60 | 11 | 861++ 117-- | ZZ | 4 | AI integration, Register developer, Anonymize dataset
 [Olmo Villegas, Natalia](https://github.com/nataliaaolmo) | 60 | 15 | 1507++ 531-- | 9 | 6 | AI integration, Rate datasets
-[Vargas Jorba, David](https://github.com/vDavidd) | 60 | 28 | 891++ 371-- | ZZ | 5 | Fakenodo, Download all datasets, Register developer, Anonymize dataset
+[Vargas Jorba, David](https://github.com/vDavidd) | 60 | 28 | 891++ 371-- | 7 | 5 | Fakenodo, Download all datasets, Register developer, Anonymize dataset
 **TOTAL** | 360  | tXX | tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 

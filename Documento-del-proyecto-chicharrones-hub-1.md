@@ -90,6 +90,20 @@ _Upload from GitHub / Zip (Medium):_
 
 _Sign up validation (Low):_
 
+Este Work Item de dificultad intermedia tiene como objetivo implementar un sistema de validación de correo electrónico cuando un usuario se registra en la plataforma.
+
+El funcionamiento es el siguiente: al registrarse, el sistema envía un correo electrónico con un enlace de activación que contiene un token único. El usuario debe acceder a su bandeja de entrada y hacer clic en dicho enlace para validar su cuenta. En caso de que el usuario intente iniciar sesión sin haber realizado este paso, el sistema bloqueará el acceso y mostrará un mensaje informativo. Además, si el token es inválido o ha sido manipulado, se notificará al usuario que la validación no fue exitosa.
+
+Para llevar a cabo esta implementación, primero configuramos el servidor de envío de correos utilizando Gmail y la librería flask_mail del framework Flask.
+
+A continuación, modificamos la función encargada del registro de usuarios. Se añadió la generación de un token único. Este token es enviado al correo electrónico del usuario a través de un enlace de activación.
+
+Posteriormente, desarrollamos una nueva función para validar el token y activar la cuenta. Esta función verifica la autenticidad y vigencia del token recibido. Si es válido, la cuenta del usuario se marca como activada en la base de datos, permitiéndole iniciar sesión. En caso contrario, se devuelve un mensaje de error informando que el token es inválido o ha expirado.
+
+Por último, se realizaron ajustes en el frontend para mostrar mensajes claros al usuario en cada paso del proceso.
+
+Con esta implementación, garantizamos que solo los usuarios con un correo electrónico válido y verificado puedan acceder a la plataforma.
+
 _View user profile (Low):_ 
 
 Este WI consiste en la visualización de la información pública de un perfil de otro usuario, con prioridad en mostrar los datasets que el usuario haya subido a la base de datos. Esta funcionalidad está presente tanto para usuarios registrados como aquellos no registrados. Para la realización de esto se utilizó de base el perfil propio del un usuario y se modificó para buscar los datos de un usuario, quitando en el proceso todo aquella información privada, siendo estos datasets no sincronizados y datasets que el usuario había hecho y estaban determinados como anónimos. 

@@ -50,8 +50,7 @@ La funcionalidad **Download dataset** se activa al hacer clic en el botón "Down
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
 
 ### Entorno de desarrollo
-Para el desarrollo del proyecto se ha utilizado Python con versiones iguales o superiores 3.12, la cual se puede instalar desde la web oficial de python https://www.python.org/downloads/release/python-3120/. También se ha usado en el proyecto Flask v3.0.3 para el desarrollo de la aplicación, Chrome Web Driver v.4.27.0 para el desarrollo de pruebas de Selenium, para la revisión de la estructura del código se uso flake8 v7.1.0. 
-Cada integrante del grupo uso el mismo entorno el cual se encuentra definido en requirements.txt y se puede instalar con el comando -> pip install -r requirements.txt. 
+Para el desarrollo del proyecto, se utilizó Python en versiones 3.12 o superiores, las cuales pueden ser instaladas desde la página oficial de Python [aquí](https://www.python.org/downloads/release/python-3120/). En cuanto al desarrollo de la aplicación, se empleó Flask v3.0.3. Para las pruebas con Selenium, se utilizó Chrome Web Driver v4.27.0, y para la revisión de la estructura del código, se hizo uso de flake8 v7.1.0. Todos los integrantes del grupo trabajaron en un entorno común, el cual está definido en el archivo requirements.txt. Este entorno puede ser instalado fácilmente ejecutando el siguiente comando -> pip install -r requirements.txt. 
 
 ### Ejercicio de propuesta de cambio
 El grupo propone modificar el archivo `view_dataset.html` para que el botón de descargar datasets diga "Download all datasets" en lugar de "Download all".

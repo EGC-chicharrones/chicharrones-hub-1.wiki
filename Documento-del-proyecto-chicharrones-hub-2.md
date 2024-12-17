@@ -5,8 +5,8 @@
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Blanquero Blanco, Ignacio](https://github.com/ignblabla) | 60 | 27 | 1772++ 603-- | 7 | 1 | Fakenodo, Download all datasets, Rate datasets
-[Cabello Martín, Adrián](https://github.com/adrcabmar) | 60 | 17 | 1606++ 1285-- | ZZ | 0 | Search queries, Rate datasets
-[Carrera Talaverón, María de la Salud](https://github.com/maryycarrera) | 60 | 30 | 970++ 357-- | 6 | 14 | Search queries, Register developer, Anonymize dataset
+[Cabello Martín, Adrián](https://github.com/adrcabmar) | 60 | 17 | 1606++ 1285-- | 14 | 0 | Search queries, Rate datasets
+[Carrera Talaverón, María de la Salud](https://github.com/maryycarrera) | 60 | 30 | 970++ 357-- | 8 | 14 | Search queries, Register developer, Anonymize dataset
 [Montero López, Antonio](https://github.com/antonio-mz) | 60 | 11 | 861++ 117-- | ZZ | 4 | AI integration, Register developer, Anonymize dataset
 [Olmo Villegas, Natalia](https://github.com/nataliaaolmo) | 60 | 15 | 1507++ 531-- | 9 | 6 | AI integration, Rate datasets
 [Vargas Jorba, David](https://github.com/vDavidd) | 60 | 28 | 891++ 371-- | 7 | 5 | Fakenodo, Download all datasets, Register developer, Anonymize dataset

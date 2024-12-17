@@ -97,6 +97,14 @@ En el frontend solo se han añadido los forms necesarios nuevos para el filtrado
 
 **_Download in different formats (Medium):_**
 
+Este WI de dificultad media tiene como objetivo el poder descargar los modelos de un dataset y el dataset entero en distintos formatos. En este caso los formatos de descarga han sido los mismos que los del uvlhub oficial: uvl, Glencoe, DIMACS y SPLOT.
+
+El funcionamiento del WI es el siguiente: ahora al darle al botón export en un modelo, te deja descargar el archivo en el formato buscado con su extensión correspondiente, antes se descargaban en txt. Además, se ha añadido un dropdown al botón download dataset que te deja seleccionar nuevamente un formato, descargando el dataset entero en el formato deseado.
+
+La implementación se ha llevado a cabo modificando las funciones que exportaban y que se alojan en flamapy, haciendo que la extensión cambie. Aparte se han añadido tres nuevas funciones para descargar el dataset entero en los diferentes formatos.
+
+En el frontend solo se ha modificado el cambio de botón a dropdown.
+
 **_Upload from GitHub / Zip (Medium):_**
 
 **_Sign up validation (Low):_**

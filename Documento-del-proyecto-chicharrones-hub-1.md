@@ -82,7 +82,17 @@ En cuanto a cambios en la arquitectura del proyecto, se añadió un nuevo direct
 
 Desde el punto de vista del usuario, el bot sirve como una interfaz alternativa a la ofrecida en la aplicación web, solo que lo puede usar desde un servidor de Discord en el que esté instalado o, alternativamente, desde sus mensajes directos. Las funcionalidades de UVLHub ofrecidas son listar los 5 últimos datasets subidos (como en la página principal), buscar datasets por distintos criterios como nombre, autor, ORCID o tags (como en la página Explore) y descargar los modelos UVL de un dataset en formato Zip al introducir su ID. En las búsquedas de datasets, se muestran páginas de resultados, en las cuales se pueden ver información de cada dataset, incluyendo título, descripción, autor, DOI y calificación.
 
-**_Advanced filtering (High):_**
+**_Advanced filtering (High):_** 
+Este WI item de dificultad alta tiene como objetivo la realización de múltiples filtros que se apliquen al explorar datasets. Entre los pedidos de forma expresa por el issue del repositorio principal, se encuentra el filtrado por contado de modelos y el filtrado por número de features. 
+
+El funcionamiento del WI es el siguiente: un usuario puede irse a la página de explora y verá tres nuevos filtros; modelos, features y constraints. El usuario entonces podrá ajustar el número de cualquiera de estos tres y verá los databases que sostengan esas tres condiciones. En el caso del que el usuario no indique nada en ninguno de los tres campos, la página ignorará dichos valores hasta que cambien a un valor correcto.
+
+Estos tres filtros funcionan a la vez tanto con el filtro base del repositorio, como con el nuevo buscador de la página, implementado con chicharrones-hub-2.
+
+Esta implementación se ha llevado a cabo mediante la modificación de la función de filtrado del repositorio, añadiendo que filtre por la suma total de features totales en el dataset, la suma total de constraints en el dataset y la suma de modelos en el dataset.
+
+
+En el frontend solo se han añadido los forms necesarios nuevos para el filtrado de los atributos del WI, así como el cuerpo de json necesario para que las rutas de explore encuentren y usen los valores de filtrado nuevos.
 
 **_Download in different formats (Medium):_**
 

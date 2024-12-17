@@ -19,7 +19,7 @@
 * Total de reuniones: TR
 * Total de reuniones presenciales: 1
 * Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: 1 hora
+* Total de tiempo empleado en reuniones presenciales: 1,5 horas
 * Total de tiempo empleado en reuniones virtuales: TTRP
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
@@ -29,8 +29,9 @@
   * Acuerdo 2024-01-01: Desarrollo del acta de constitución y reparto de los WIs de los que se iba a encargar cada uno, debiendo realizarse sus correspondientes prototipos funcionales para cada uno de ellos.
 
 ## ACTA 2024-02
-* Asistentes: A, B, C
+* Asistentes: todos los integrantes del equipo
 * Acuerdos tomados:
-  * Acuerdo 2024-02-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2024-02-NN: redacción del acuerdo
+  * Acuerdo 2024-02-01: Definición de las políticas de ramas, issues, pull requests y commits, acordadas también con chicharrones-hub-2
+  * Acuerdo 2024-02-02: Definición del procedimiento para implementar un cambio, detallando la manera en la que se debe revisar, cuántos miembros del equipo deben revisarlo y acciones a tomar en caso de que este sea denegado, acordado también con chicharrones-hub-2
+  * Acuerdo 2024-02-03: Establecimiento de los mecanismos de despliegue e integración continua, acordado también con chicharrones-hub-2.
+

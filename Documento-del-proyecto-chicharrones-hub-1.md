@@ -7,7 +7,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [Avilés Carrera, Francisco](https://github.com/franavi) | 60 | [24](https://github.com/EGC-chicharrones/chicharrones-hub-1/graphs/contributors) | [1619](https://github.com/EGC-chicharrones/chicharrones-hub-1/graphs/contributors) | [3](https://github.com/EGC-chicharrones/chicharrones-hub-1/commit/098d809401946c132480b29c30fce72431ed9c00), [1](https://github.com/EGC-chicharrones/chicharrones-hub-1/commit/04812ff83bde16fe6db88b48c5640df6b6e61abd), [3](https://github.com/EGC-chicharrones/chicharrones-hub-1/commit/8e8952df27274c5753de7ac2555b1fb7a9c6aad6#diff-62ab8638804004a93a9d53d5e3cbbade1d8ba5867d111720146b6d84482dddd0), [3](https://github.com/EGC-chicharrones/chicharrones-hub-1/commit/4ecce51dfbb024d58a0040f68fba83c239b3b159) | [8](https://github.com/EGC-chicharrones/chicharrones-hub-1/issues/created_by/franavi) | Sign up validation (Low) y Advanced filtering (High)
 [Pérez Manzano, Francisco](https://github.com/franciscoperezus) | 60 | [14](https://github.com/EGC-chicharrones/chicharrones-hub-1/graphs/contributors) | [1006](https://github.com/EGC-chicharrones/chicharrones-hub-1/graphs/contributors) | ZZ | [3](https://github.com/EGC-chicharrones/chicharrones-hub-1/issues?q=is%3Aissue+author%3AFranciscoPerezUS) | Descripción breve
 [Pérez Vargas, Diego José](https://github.com/dxd-tech) | 60 | [25](https://github.com/EGC-chicharrones/chicharrones-hub-1/commits?author=DXD-Tech) | [1394](https://github.com/EGC-chicharrones/chicharrones-hub-1/graphs/contributors) | [2](https://github.com/EGC-chicharrones/chicharrones-hub-1/commit/99274e37ca9566eed6c51f2fc25f56230e24ee0f), [5](https://github.com/EGC-chicharrones/chicharrones-hub-1/commit/9eca313669c4da331e7017789ac020627885fc56), [4](https://github.com/EGC-chicharrones/chicharrones-hub-1/commit/59a2a89c57898129947b19cef51a98dd087cce7a) | [7](https://github.com/EGC-chicharrones/chicharrones-hub-1/issues/created_by/DXD-Tech) | Bot integration (telegram, discord..) (High) y Upload from GitHub / Zip (Medium)
-[Molins López, Alexis](https://github.com/alemollop) | HH | XX | YY | ZZ | II | Descripción breve 
+[Molins López, Alexis](https://github.com/alemollop) | 60 | XX | YY | ZZ | II | Descripción breve 
 [Pizzano Cerrillos, Andrés](https://github.com/andpizcer) | HH | XX | YY | ZZ | II | Descripción breve 
 [Torralba Lanzas, Lorenzo](https://github.com/lorenx16) | HH | XX | YY | ZZ | II | Descripción breve 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII |
@@ -93,10 +93,119 @@ _Sign up validation (Low):_
 _View user profile (Low):_
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
+El proceso de desarrollo adoptado en este proyecto integra enfoques modernos para la gestión del ciclo de vida del software, combinado con herramientas que fomentan la colaboración. Este modelo asegura un desarrollo ágil, organizado y escalable, desde la planificación inicial hasta la implementación de cambios en producción. A continuación, se describen los aspectos fundamentales del proceso y su integración con las herramientas utilizadas.
+
+**Estrategia de Ramificación**
+
+Con el fin de manejar de forma eficiente los cambios y las colaboraciones, se ha implementado una estrategia de ramificación basada en una variante simplificada de Gitflow. Este enfoque utiliza un conjunto de ramas con funciones específicas:
+
+  * Rama principal (main): Es el núcleo del proyecto. Esta rama siempre contiene una versión estable y lista para desplegar en producción. Solo se integran en ella los cambios que han sido rigurosamente probados y validados, garantizando la estabilidad del entorno de producción.
+
+  * Rama de características (feature): Se genera a partir de la rama principal y representa el desarrollo de nuevas funcionalidades o mejoras. Cada nueva característica tiene su propia rama feature, la cual, una vez completada y verificada, se incorpora nuevamente a la rama principal para mantener el proyecto actualizado.
+
+  * Rama de errores (bug): Se utiliza para la detección y corrección de fallos en el sistema. Esta rama se crea cuando se identifica un error que requiere atención inmediata. Tras solucionar el inconveniente, la rama bug se fusiona de nuevo con main para asegurar que la corrección se aplique a la versión estable.
+
+  * Rama de corrección (fix): Similar a la rama bug, pero enfocada en la solución de problemas críticos que afectan la producción. Este tipo de ramas se crea para abordar errores de alta prioridad y, una vez resueltos, se integran en la rama principal, garantizando que la producción se mantenga estable.
+
+  * Rama de cambios (change): Esta rama se utiliza para implementar modificaciones significativas en la configuración, arquitectura o diseño del sistema. Permite realizar ajustes profundos sin comprometer la estabilidad de la rama principal. Tras realizar las pruebas necesarias, los cambios se integran de nuevo en la rama principal.
+
+Este enfoque estructurado y simplificado de ramificación facilita un desarrollo ordenado y colaborativo, permitiendo al equipo mantener un control eficiente de las versiones y garantizar una gestión efectiva a lo largo del ciclo de vida del software.
+
+**Herramientas Utilizadas**  
+
+El proceso de desarrollo se apoya en GitHub como la plataforma central para colaboración, control de versiones y automatización. Las principales herramientas implementadas son:
+
+- **GitHub Issues**: Se utilizan para gestionar tareas del proyecto, como nuevas funcionalidades, pruebas, corrección de errores o documentación. Cada *issue* facilita la planificación, priorización y seguimiento del trabajo.
+
+- **Proyectos de GitHub**: Se emplean tableros para organizar y visualizar el flujo de trabajo. Las tareas se clasifican en columnas como "Pendiente", "En Progreso" y "Terminado", ayudando a gestionar prioridades y monitorear el avance.
+
+- **GitHub Workflows**: Automatizan procesos clave como la integración y entrega continua (CI/CD) y la ejecución de pruebas. También verifican la calidad del código y aseguran que se cumplan los estándares del proyecto.
+
+Estas herramientas permiten un desarrollo más ágil y controlado, favoreciendo la colaboración y eficiencia en el ciclo de vida del software.
+
+Aquí tienes el proceso de gestión de un cambio más sencillo, como la modificación de la etiqueta de un botón, siguiendo la estructura de ciclo de vida:
+
+### **Ciclo de vida en un cambio**
+
+A continuación, se describen los pasos del proceso para gestionar los cambios propuestos:
+
+**Cambio Propuesto**  
+Para ilustrar el ciclo de desarrollo, se presenta un ejemplo de un cambio solicitado en el sistema:
+
+**Cambio propuesto**: Modificar la etiqueta de un botón en la interfaz de usuario, cambiando de "Enviar" a "Confirmar". Este cambio es sencillo y no afectará a otras funcionalidades del sistema, por lo que se gestionará de manera directa.
+
+**Planificación y Creación del Issue**:  
+Se crea un issue en GitHub, siguiendo la política [TIPO DE ISSUE] {nombre de la issue}, en este caso sería titulado "[CHANGE] confirm_button". En la descripción, utilizando las plantillas proporcionadas para la creación de issues, se describe el cambio en sí de forma detallada. Se le deberá asignar una prioridad según se vea necesario, en este caso LOW. La incidencia se asigna a un desarrollador para que lo implemente.
+
+**Creación de la Rama Feature**:  
+A partir de la rama *main*, se crea una nueva rama *change* en este caso, llamada *change/confirm-button* siguiendo la nomenclatura ya establecida.
+
+**Desarrollo**:  
+En la rama *change*, se modifica el archivo de la interfaz de usuario donde se encuentra el botón. El texto del botón se actualiza de "Enviar" a "Confirmar". Se realiza un commit con un mensaje siguiendo la política: style: confirm button updated,<linea en blanco>, No description needed. Refs #numero_de_issue.
+
+**Revisión de Código**:  
+Se crea una pull request (PR) asociada al issue para fusionar la rama *change* en *main*. El equipo revisa la PR, verificando que el cambio de la etiqueta se haya realizado correctamente y que no afecte a otras partes de la aplicación.
+
+**Integración en Main**:  
+Tras la aprobación de la PR, la issue queda cerrada y los cambios se fusionan en *main*. Esto desencadena un workflow que valida que el repositorio esté en buen estado después del cambio.
+
+Finalmente, se verifica en el entorno de producción que el botón ahora muestre la etiqueta "Confirmar" correctamente y que el sistema siga funcionando sin problemas.
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
-Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+<html><head></head><body><p>En el desarrollo de proyectos de software modernos, es esencial adoptar un enfoque organizado y ágil que garantice no solo un producto de alta calidad, sino también eficiencia en el proceso de desarrollo, facilidad de mantenimiento y escalabilidad del sistema. Este enfoque debe incluir una configuración adecuada de los entornos de desarrollo, una gestión eficiente de versiones, y una integración y despliegue continuo (CI/CD) bien definida. En nuestro proyecto de gestión de alquileres de viviendas, hemos implementado estas prácticas y herramientas para asegurar una alta disponibilidad, rendimiento y consistencia a lo largo de todas las fases del ciclo de vida del desarrollo, desde el desarrollo inicial hasta el despliegue final en producción.</p>
+<p>Para lograr estos objetivos, hemos empleado tecnologías modernas que facilitan una integración fluida entre los distintos módulos y fomentan una colaboración efectiva entre los miembros del equipo de desarrollo. Entre las herramientas clave utilizadas en el proceso de desarrollo se encuentran Docker, Git y un sistema automatizado de CI/CD. Estas herramientas, junto con las mejores prácticas de desarrollo ágil, nos permiten entregar funcionalidades de alta calidad en tiempos reducidos y mantener un código limpio y modular.</p>
+<p>Además, hemos adoptado un enfoque basado en contenedores y entornos virtualizados para gestionar de manera eficiente las dependencias, bases de datos y otros componentes del sistema. Esto asegura que los entornos de desarrollo y producción sean consistentes y escalables. La integración continua está configurada para automatizar las pruebas y el despliegue de nuevas funcionalidades, lo que permite un ciclo de desarrollo más ágil y menos propenso a errores. A continuación, se detallan las herramientas empleadas.</p>
+<p><strong>Entorno de Desarrollo Utilizado</strong><br>
+El sistema se ha desarrollado basándose en un fork del proyecto UVLHub alojado en un repositorio independiente. Este repositorio ha facilitado la gestión de las Work Items (WIs) y el desarrollo controlado de nuevas funcionalidades. Herramientas principales y versiones utilizadas:</p>
+
+Herramienta | Descripción
+-- | --
+Python | Lenguaje principal para el backend y scripts.
+Flask | Framework de desarrollo web para manejar la API.
+Docker | Contenerización del sistema y despliegue.
+Vagrant | Herramienta para configurar entornos virtualizados.
+GitHub Actions | Herramienta CI/CD para automatizar el flujo de trabajo.
+Codacy | Análisis automático del código para asegurar calidad.
+Docker Hub | Almacenamiento de imágenes Docker.
+Render | Plataforma de despliegue en la nube.
+
+
+<p><strong>Instalación del Sistema</strong><br>
+A continuación, se detallan los pasos para configurar y ejecutar el sistema tanto en un entorno local como en los subsistemas relacionados. En este proyecto, hemos utilizado Visual Studio Code (VSCode) como el entorno de desarrollo principal. VSCode es un editor de código ligero pero potente que ofrece soporte para varios lenguajes y herramientas, lo que facilita su integración con tecnologías como Git, Docker y herramientas de CI/CD. Además, VSCode ha sido configurado con extensiones clave para optimizar el flujo de trabajo del equipo, como:</p>
+<ul>
+<li><strong>Extensiones de Python</strong>: Para facilitar la escritura, depuración y ejecución de scripts Python (por ejemplo, Docker, Flake8).</li>
+<li><strong>Git y GitHub</strong>: Facilita la gestión del control de versiones, commits, pull requests y ramas.</li>
+</ul>
+<p><strong>Requisitos Previos</strong><br>
+Asegúrate de tener instaladas las siguientes herramientas en tu sistema:</p>
+<ul>
+<li><strong>Git</strong>: Para clonar y gestionar el repositorio.</li>
+<li><strong>Docker</strong>: Para ejecutar el sistema en contenedores.</li>
+<li><strong>Python</strong>: Necesario para ejecutar el entorno Flask.</li>
+<li><strong>Vagrant</strong>: Para configurar el entorno virtualizado.</li>
+<li><strong>Render</strong>: Plataforma previamente configurada para el despliegue en la nube.</li>
+</ul>
+<p><strong>Integración Continua y Despliegue Continuo (CI/CD)</strong><br>
+Se ha implementado un pipeline automatizado para asegurar la calidad del código, las pruebas y el despliegue eficiente del sistema. El flujo de trabajo incluye los siguientes pasos:</p>
+<ol>
+<li><strong>Commit Validator</strong>: Verificación automática de los commits para asegurar el cumplimiento de las convenciones de mensajes y calidad.</li>
+<li><strong>Lint</strong>: Uso de herramientas como Flake8 y Black para análisis estático y formateo automático del código.</li>
+<li><strong>Codacy</strong>: Análisis automático del código fuente para identificar errores, problemas de seguridad y estándares de calidad.</li>
+<li><strong>Run Tests</strong>: Ejecución de pruebas unitarias y de integración con herramientas como pytest. Las pruebas se ejecutan automáticamente en cada <em>push</em> o <em>pull request</em>.</li>
+<li><strong>PR Agent Approval</strong>: Revisión automatizada de pull requests mediante agentes que verifican las pruebas y el análisis de calidad.</li>
+<li><strong>Publicar Imágenes Docker</strong>: Se generan imágenes Docker a partir del código validado y se publican automáticamente en Docker Hub.</li>
+<li><strong>Despliegue en Render</strong>: Automatización del despliegue en la plataforma Render, asegurando alta disponibilidad y accesibilidad.</li>
+<li><strong>Despliegue con Vagrant</strong>: Para entornos locales o de pruebas, se automatiza el despliegue utilizando Vagrant.</li>
+</ol>
+<p><strong>Subsistemas Relacionados</strong><br>
+El sistema interactúa con los siguientes subsistemas:</p>
+<ul>
+<li><strong>Base de datos</strong>: MariaDB configurada para almacenar la información necesaria.</li>
+<li><strong>Docker Hub</strong>: Almacenamiento de imágenes del sistema para facilitar el despliegue.</li>
+<li><strong>Render</strong>: Plataforma para despliegue continuo en producción.</li>
+<li><strong>Codacy</strong>: Servicio externo para análisis y reporte de la calidad del código.</li>
+</ul>
+<p>La configuración del entorno, la automatización mediante CI/CD y el uso de herramientas modernas como Docker y Vagrant garantizan que el sistema sea escalable, fácil de instalar y mantener. La documentación clara y los procesos bien definidos facilitan la incorporación de nuevos desarrolladores y la expansión del proyecto.</p></body></html> 
 
 ### Ejercicio de propuesta de cambio
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 

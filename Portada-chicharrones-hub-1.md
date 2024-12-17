@@ -8,7 +8,7 @@
 | ------------- | ------------- |
 | [Avilés Carrera, Francisco](https://github.com/franavi) | 9 |
 | [Molins López, Alexis](https://github.com/alemollop) | [1-10] |
-| [Pérez Manzano, Francisco](https://github.com/franciscoperezus) | [1-10] |
+| [Pérez Manzano, Francisco](https://github.com/franciscoperezus) | 9 |
 | [Pérez Vargas, Diego José](https://github.com/dxd-tech) | 10 |
 | [Pizzano Cerrillos, Andrés](https://github.com/andpizcer) | 9 |
 | [Torralba Lanzas, Lorenzo](https://github.com/lorenx16) | 7 |

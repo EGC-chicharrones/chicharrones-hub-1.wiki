@@ -49,7 +49,7 @@
 ## ACTA 2024-05
 * Asistentes: todos los integrantes del equipo
 * Acuerdos tomados:
-  * Acuerdo 2024-05-01: Reparto de las últimas tareas de gestión y cambios en el proyecto (mergear Pull Requets, cerrar Issues, borrar ramas, análisis colaborativo del código, evaluación del cumplimiento de las políticas establecidas en reuniones anteriores...)
+  * Acuerdo 2024-05-01: Reparto de las últimas tareas de gestión y cambios en el proyecto (mergear _pull requests_, cerrar _issues_, borrar ramas, inspección colaborativa del código, evaluación del cumplimiento de las políticas establecidas en reuniones anteriores...)
 
 ## ACTA 2024-06
 * Asistentes: todos los integrantes del equipo

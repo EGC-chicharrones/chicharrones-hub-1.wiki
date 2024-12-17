@@ -29,7 +29,7 @@ Este proyecto está integrado con el trabajo de [chicharrones-hub-2](https://git
   * Sistema desplegado: la aplicación desarrollada por ambos equipos está disponible en [Render.](https://chicharrones-hub.onrender.com/)
 La integración de chicharrones-hub-1 con chicharrones-hub-2 tuvo lugar no solo por la experiencia previa de trabajo con miembros de ambos, sino también para permitir una evaluación y aprobación de cambios más colaborativa, además de ofrecer la posibilidad de compartir el WI de Fakenodo.
 
-## Resumen ejecutivo (800 palabras aproximadamente)
+## Resumen ejecutivo
 El proyecto desarrollado por chicharrones-hub-1 en conjunto con chicharrones-hub-2 ha tenido, como objetivo principal, el desarrollo de nuevas funcionalidades para el sistema de UVLHub y la aplicación y el aprendizaje de técnicas de gestión de la configuración y trabajo en grupo para optimizar los procesos de desarrollo, pruebas y entrega de software.
 
 El equipo chicharrones-hub-1 se ha encargado del desarrollo de los siguientes work items, que enriquecen la experiencia del usuario de UVLHub:
@@ -67,7 +67,7 @@ Los resultados de la ejecución de estas tareas automáticas han permitido acele
 
 Cabe destacar que el despliegue de la aplicación, además de realizarse en Render, está disponible en contenedores Docker. Las imágenes se encuentran publicadas en Docker Hub e incluyen sus dependencias y puertos expuestos. Esto permite un despliegue sencillo, sin necesidad de realizar una configuración adicional extensiva.
 
-### Descripción del sistema (1.500 palabras aproximadamente)
+### Descripción del sistema
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
 Los cambios realizados en el proyecto por parte del equipo chicharrones-hub-1 son los siguientes:
@@ -92,7 +92,7 @@ _Sign up validation (Low):_
 
 _View user profile (Low):_
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+### Visión global del proceso de desarrollo
 El proceso de desarrollo adoptado en este proyecto integra enfoques modernos para la gestión del ciclo de vida del software, combinado con herramientas que fomentan la colaboración. Este modelo asegura un desarrollo ágil, organizado y escalable, desde la planificación inicial hasta la implementación de cambios en producción. A continuación, se describen los aspectos fundamentales del proceso y su integración con las herramientas utilizadas.
 
 **Estrategia de Ramificación**
@@ -151,10 +151,9 @@ Tras la aprobación de la PR, la issue queda cerrada y los cambios se fusionan e
 
 Finalmente, se verifica en el entorno de producción que el botón ahora muestre la etiqueta "Confirmar" correctamente y que el sistema siga funcionando sin problemas.
 
-### Entorno de desarrollo (800 palabras aproximadamente)
-<html><head></head><body><p>En el desarrollo de proyectos de software modernos, es esencial adoptar un enfoque organizado y ágil que garantice no solo un producto de alta calidad, sino también eficiencia en el proceso de desarrollo, facilidad de mantenimiento y escalabilidad del sistema. Este enfoque debe incluir una configuración adecuada de los entornos de desarrollo, una gestión eficiente de versiones, y una integración y despliegue continuo (CI/CD) bien definida. En nuestro proyecto de gestión de alquileres de viviendas, hemos implementado estas prácticas y herramientas para asegurar una alta disponibilidad, rendimiento y consistencia a lo largo de todas las fases del ciclo de vida del desarrollo, desde el desarrollo inicial hasta el despliegue final en producción.</p>
-<p>Para lograr estos objetivos, hemos empleado tecnologías modernas que facilitan una integración fluida entre los distintos módulos y fomentan una colaboración efectiva entre los miembros del equipo de desarrollo. Entre las herramientas clave utilizadas en el proceso de desarrollo se encuentran Docker, Git y un sistema automatizado de CI/CD. Estas herramientas, junto con las mejores prácticas de desarrollo ágil, nos permiten entregar funcionalidades de alta calidad en tiempos reducidos y mantener un código limpio y modular.</p>
-<p>Además, hemos adoptado un enfoque basado en contenedores y entornos virtualizados para gestionar de manera eficiente las dependencias, bases de datos y otros componentes del sistema. Esto asegura que los entornos de desarrollo y producción sean consistentes y escalables. La integración continua está configurada para automatizar las pruebas y el despliegue de nuevas funcionalidades, lo que permite un ciclo de desarrollo más ágil y menos propenso a errores. A continuación, se detallan las herramientas empleadas.</p>
+### Entorno de desarrollo
+<html><head></head><body>
+
 <p><strong>Entorno de Desarrollo Utilizado</strong><br>
 El sistema se ha desarrollado basándose en un fork del proyecto UVLHub alojado en un repositorio independiente. Este repositorio ha facilitado la gestión de las Work Items (WIs) y el desarrollo controlado de nuevas funcionalidades. Herramientas principales y versiones utilizadas:</p>
 
@@ -163,7 +162,6 @@ Herramienta | Descripción
 Python | Lenguaje principal para el backend y scripts.
 Flask | Framework de desarrollo web para manejar la API.
 Docker | Contenerización del sistema y despliegue.
-Vagrant | Herramienta para configurar entornos virtualizados.
 GitHub Actions | Herramienta CI/CD para automatizar el flujo de trabajo.
 Codacy | Análisis automático del código para asegurar calidad.
 Docker Hub | Almacenamiento de imágenes Docker.
@@ -171,7 +169,7 @@ Render | Plataforma de despliegue en la nube.
 
 
 <p><strong>Instalación del Sistema</strong><br>
-A continuación, se detallan los pasos para configurar y ejecutar el sistema tanto en un entorno local como en los subsistemas relacionados. En este proyecto, hemos utilizado Visual Studio Code (VSCode) como el entorno de desarrollo principal. VSCode es un editor de código ligero pero potente que ofrece soporte para varios lenguajes y herramientas, lo que facilita su integración con tecnologías como Git, Docker y herramientas de CI/CD. Además, VSCode ha sido configurado con extensiones clave para optimizar el flujo de trabajo del equipo, como:</p>
+A continuación, se detallan los pasos para configurar y ejecutar el sistema:</p>
 <ul>
 <li><strong>Extensiones de Python</strong>: Para facilitar la escritura, depuración y ejecución de scripts Python (por ejemplo, Docker, Flake8).</li>
 <li><strong>Git y GitHub</strong>: Facilita la gestión del control de versiones, commits, pull requests y ramas.</li>
@@ -182,7 +180,6 @@ Asegúrate de tener instaladas las siguientes herramientas en tu sistema:</p>
 <li><strong>Git</strong>: Para clonar y gestionar el repositorio.</li>
 <li><strong>Docker</strong>: Para ejecutar el sistema en contenedores.</li>
 <li><strong>Python</strong>: Necesario para ejecutar el entorno Flask.</li>
-<li><strong>Vagrant</strong>: Para configurar el entorno virtualizado.</li>
 <li><strong>Render</strong>: Plataforma previamente configurada para el despliegue en la nube.</li>
 </ul>
 <p><strong>Integración Continua y Despliegue Continuo (CI/CD)</strong><br>
@@ -195,7 +192,6 @@ Se ha implementado un pipeline automatizado para asegurar la calidad del código
 <li><strong>PR Agent Approval</strong>: Revisión automatizada de pull requests mediante agentes que verifican las pruebas y el análisis de calidad.</li>
 <li><strong>Publicar Imágenes Docker</strong>: Se generan imágenes Docker a partir del código validado y se publican automáticamente en Docker Hub.</li>
 <li><strong>Despliegue en Render</strong>: Automatización del despliegue en la plataforma Render, asegurando alta disponibilidad y accesibilidad.</li>
-<li><strong>Despliegue con Vagrant</strong>: Para entornos locales o de pruebas, se automatiza el despliegue utilizando Vagrant.</li>
 </ol>
 <p><strong>Subsistemas Relacionados</strong><br>
 El sistema interactúa con los siguientes subsistemas:</p>
@@ -205,7 +201,7 @@ El sistema interactúa con los siguientes subsistemas:</p>
 <li><strong>Render</strong>: Plataforma para despliegue continuo en producción.</li>
 <li><strong>Codacy</strong>: Servicio externo para análisis y reporte de la calidad del código.</li>
 </ul>
-<p>La configuración del entorno, la automatización mediante CI/CD y el uso de herramientas modernas como Docker y Vagrant garantizan que el sistema sea escalable, fácil de instalar y mantener. La documentación clara y los procesos bien definidos facilitan la incorporación de nuevos desarrolladores y la expansión del proyecto.</p></body></html> 
+<p>La configuración del entorno, la automatización mediante CI/CD y el uso de herramientas modernas como Docker garantizan que el sistema sea escalable, fácil de instalar y mantener. La documentación clara y los procesos bien definidos facilitan la incorporación de nuevos desarrolladores y la expansión del proyecto.</p></body></html> 
 
 ### Ejercicio de propuesta de cambio
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
